@@ -53,6 +53,8 @@
     build: {
       target: 'esnext',
       outDir: 'build',
+      sourcemap: false,
+      minify: 'terser',
     },
     server: {
       port: 3000,
